@@ -3,6 +3,7 @@ authors = ["Jorge Aparicio <japaricious@gmail.com>"]
 build = "build.rs"
 name = "hellopp"
 version = "0.1.0"
+edition = "2021"
 
 [build-dependencies]
 cc = "1.0.73"
